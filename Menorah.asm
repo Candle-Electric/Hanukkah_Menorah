@@ -183,6 +183,7 @@ Main_Loop:
 .Candles12_Both_1
 	bp .frame)counter, 0
 	mov #<Candles12Both_1, candles12_spr_address
+	mov #>CandlesBoth_1, candles12_spr_address+1
 	jmpf .Candles34_1
 ...Both_2
 	bp .frame_counter, 0, .Candles34_1
