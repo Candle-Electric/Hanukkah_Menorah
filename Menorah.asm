@@ -259,6 +259,9 @@ Main_Loop:
 	mov #<Candle8_Lit, Candles89_Sprite_Address
 	mov #>Candle8_Lit, Candles89_Sprite_Address+1
 	jmpf .Draw_Graphics
+.Candle8_Lit_2
+	; ...
+	mov #<>LeftCandle_2, Candles89_Sprite_Address ; (+1)
 .Candles_89_Both
 	ld candles_lit
 	sub #9
