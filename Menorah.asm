@@ -261,6 +261,7 @@ Main_Loop:
 	jmpf .Draw_Graphics
 .Candle8_Lit_2
 	; ...
+	bn Frame_Number, 0, .Candles89_Both ; 2031
 	mov #<>LeftCandle_2, Candles89_Sprite_Address ; (+1)
 .Candles_89_Both
 	ld candles_lit
