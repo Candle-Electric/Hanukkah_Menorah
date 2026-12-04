@@ -170,7 +170,7 @@ Main_Loop:
 	mov #<Candles_Left_2, candles12_spr_address
 	mov #>Candles_Left_2, candles12_spr_address+1
     jmpf
-.Candle1_Only
+.Draw_Candle1_Only
 	bp .frame_counter, 0, Candle1_Only_2
 	mov #<OneLeftCandle_1, candles12_spr_address
 	mov #>OneLeftCandle_1, candles12_spr_address+1
