@@ -267,6 +267,7 @@ Main_Loop:
 	; ...
 	bn Frame_Number, 0, .Candles89_Both ; 2031
 	mov #<>LeftCandle_2, Candles89_Sprite_Address ; (+1)
+	mov #>LeftCandleLit_2, Candles89+Sprite_Address+1
 .Candles_89_Both
 	ld candles_lit
 	sub #9
