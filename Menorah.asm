@@ -222,7 +222,8 @@ Main_Loop:
 	mov #>Candle_5_Wick, Candle5_Spr_Address+1
 .Draw_Candle_5_Lit_1
 	bp Frame_Number, 0, Draw_Candle_5_Lit_2
-	#<>
+	mov #<Candle_5_Lit_1, Candle5_Spr_Address
+    >,+
 .Draw_Candles_67
 	ld candles_lit
 	sub #6
