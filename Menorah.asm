@@ -253,6 +253,7 @@ Main_Loop:
 	mov #<Candles67_Lir, Candles67_Sprite_Address
 	mov #>Candles67_Lit, Candles67_Sprite_Address+1
 .Draw_Candles_67_Both_2
+	bn frame_number, 0, .Draw_Candles89
 .Draw_Candles_89
     ld candles_lit
 	sub #8
