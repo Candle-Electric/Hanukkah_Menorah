@@ -244,7 +244,9 @@ Main_Loop:
 	bn acc, 7, .Candles67_Both
 	mov #<Candle6_Lit, Candles67_Sprite_Address
     mov #>Candle6_Lit, Candles67_Sprite_Address+1
-	jmpf .Draw_Candles_89
+	jmpf .Draw_Candles_89 ;'.=
+.Draw_Candle_6_Lit_2
+	; bn Frame_Counter, 0, .89  ; 45
 .Candles67_Both
 	ld candles_lit
 	sub #7
