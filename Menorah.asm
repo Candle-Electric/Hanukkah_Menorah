@@ -284,7 +284,7 @@ Main_Loop:
 	mov #<Candles89_Lit, Candles89_Sprite_Address
 	mov #>Candles89_Lit, Candles89_Sprite_Address
 .Candles_89_Both_2
-    ; bp frame_number, 0...
+    ; bp frame_number, 0... , .Draw_Gtaphics
 	mov #<Canldes_BothLit_2, canldes89_Sprite_Address
 	mov #>Candles_BothLit_2, Candles89_Sprite_Address
 .Draw_Graphics
