@@ -133,7 +133,6 @@ T_BTN_UP1                equ     0
 start:
     mov #1, candles_lit
 Main_Loop:
-
 	.cnop	0,$200		; Pad To An Even Number Of Blocks
 .Get_Input    
 	callf Get_Input
