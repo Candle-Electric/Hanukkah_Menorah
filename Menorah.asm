@@ -129,7 +129,6 @@ T_BTN_UP1                equ     0
 ;=======================;
 ; Main program
 ;=======================;
-
 start:
     mov #1, candles_lit
 Main_Loop:
