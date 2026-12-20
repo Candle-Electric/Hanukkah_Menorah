@@ -92,7 +92,6 @@ T_BTN_LEFT1              equ     2
 T_BTN_DOWN1              equ     1
 T_BTN_UP1                equ     0
 
-
 ;=======================;
 ;VMU Application Header ;
 ;=======================;
