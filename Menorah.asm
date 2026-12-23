@@ -158,6 +158,8 @@ Main_Loop:
 	bz .Draw_Graphics
 	sub #1
 	bz .Draw_Candle1_Only
+	sub #1
+	bz .Candles12_Both_1
 	bp frame_counter, 0, .Candles12_2
 	mov #<Candles_Left_1, candles12_spr_address
 	mov #>Candles_Left_1, candles12_spr_address+1
