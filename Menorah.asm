@@ -213,6 +213,8 @@ Main_Loop:
     mov #<Candles34_Both_0, candles34_Spr_Address
     mov #>Candles34_Both_1, candles34_Spr_Address+1 ; Just "Candles Both," Since Slots Can Share Graphics.
 .Draw_Candles34_Both_2
+	mov #<
+	mov #>
 .Draw_Candle_5
 	ld candles_lit
     sub #5
