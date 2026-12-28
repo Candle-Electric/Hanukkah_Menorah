@@ -282,7 +282,7 @@ Main_Loop:
 	sub #9
 	bnz .Draw_Graphics
 	bp frame_number, 0, .Candles89_Both_2
-	mov #<Candles89_Lit, Candles89_Sprite_Address
+	mov #<Candles_BothLit_1, Candles89_Sprite_Address
 	mov #>Candles89_Lit, Candles89_Sprite_Address
 .Candles_89_Both_2
     ; bp frame_number, 0... , .Draw_Gtaphics
