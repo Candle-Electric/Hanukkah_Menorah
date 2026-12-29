@@ -303,4 +303,5 @@ Main_Loop:
 	mov #40, b 
 	P_Draw_Sprite candles_89_spr_address, b, c
 	P_Blit_Screen ; jmpf Back To Main Loop?
+	inc Frame_Counter
 	jmpf Main_Oop ; ?
